@@ -1,12 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="no-referrer">
+    <meta name="color-scheme" content="light dark">
 
     <title>RasDrop</title>
 
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="RasDrop">
     <meta property="og:locale" content="ko_KR">
@@ -14,19 +17,93 @@
     <meta property="og:description" content="간편하고 빠른 영상 공유 서비스">
     <meta property="og:url" content="https://ras.moe/">
     <meta property="og:image" content="https://ras.moe/assets/rasdrop-share.png">
+    <meta property="og:image:secure_url" content="https://ras.moe/assets/rasdrop-share.png">
     <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="RasDrop">
 
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="RasDrop - 로그인 없이 성과를 공유해보세요">
     <meta name="twitter:description" content="간편하고 빠른 영상 공유 서비스">
     <meta name="twitter:image" content="https://ras.moe/assets/rasdrop-share.png">
+    <meta name="twitter:image:alt" content="RasDrop">
 
-    <script src="./redirect.js" defer></script>
+    <link rel="canonical" href="https://ras.moe/">
+
+    <!-- Immediate Redirect -->
+    <script>
+        window.location.replace("https://drop.ras.moe/");
+    </script>
+
+    <!-- SUITE Webfont -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUITE@2/fonts/variable/woff2/SUITE-Variable.css">
+
+    <style>
+        :root {
+            color-scheme: light dark;
+            background: #ffffff;
+            color: #171717;
+            font-family: "SUITE Variable", -apple-system,
+                         BlinkMacSystemFont, "Apple SD Gothic Neo",
+                         "Malgun Gothic", sans-serif;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: inherit;
+            color: inherit;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                background: #121212;
+                color: #ffffff;
+            }
+        }
+
+        main {
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin: 0 0 12px;
+        }
+
+        p {
+            font-size: 15px;
+            font-weight: 500;
+            opacity: 0.7;
+        }
+
+        a {
+            color: inherit;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>RasDrop</h1>
-    <p>RasDrop으로 이동하고 있습니다.</p>
-    <a href="https://drop.ras.moe/">직접 접속하기</a>
+    <noscript>
+        <main>
+            <h1>RasDrop</h1>
+            <p>아래 링크를 눌러 서비스에 접속해 주세요.</p>
+            <a href="https://drop.ras.moe/">RasDrop 접속하기</a>
+        </main>
+    </noscript>
 </body>
 </html>
